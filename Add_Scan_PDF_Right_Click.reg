@@ -1,0 +1,4 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\*\shell\Scan PDF\command]
+@="Z:\\Applications\\Utilities\\Scan PDF\\scanpdf.bat \"%1\""
