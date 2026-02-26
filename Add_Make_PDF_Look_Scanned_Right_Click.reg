@@ -1,0 +1,4 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\*\shell\Make PDF Look Scanned\command]
+@="Z:\\Applications\\Utilities\\make-pdf-look-scanned-windows\\makepdflookscanned.bat \"%1\""
